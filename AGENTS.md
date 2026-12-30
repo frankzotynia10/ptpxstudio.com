@@ -27,6 +27,15 @@ Before every commit, read the full diff and check it against this list. If somet
 3. Open a pull request that says what changed. Never push to `main` directly.
 4. Merge only after the person you're working for has seen the preview and said yes.
 5. Load https://ptpxstudio.com and check the change is there.
+6. Delete the merged branch, on GitHub and locally. First check that its pull request shows as merged and nothing was pushed to it afterwards:
+
+   ```
+   git switch main && git pull --prune
+   git push origin --delete BRANCH   # skip if GitHub already deleted it
+   git branch -D BRANCH
+   ```
+
+   Never delete `main` or a branch with unmerged work.
 
 To undo a bad change, revert its pull request and merge the revert.
 
