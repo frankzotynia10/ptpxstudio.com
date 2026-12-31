@@ -1,8 +1,8 @@
-# PT & PX Studio
+# Point & Pixel Studio
 
 Source for [ptpxstudio.com](https://ptpxstudio.com). Plain HTML and CSS, hosted on GitHub Pages.
 
-**Status:** placeholder page is live; the full site is in progress.
+**Status:** home and services pages. A pricing page will follow once prices are confirmed.
 
 ## Preview locally
 
@@ -24,6 +24,10 @@ Then open http://localhost:8000.
 | File | What it is |
 |---|---|
 | `index.html` | The home page |
+| `services.html` | The services page |
+| `styles.css`, `script.js` | Styles and small interactions, shared by all pages |
+| `images/`, `fonts/` | Logo, icons, share image and the Poppins font |
+| `robots.txt`, `sitemap.xml` | For search engines |
 | `CNAME` | The site's domain. Don't change it. |
 | `.nojekyll` | Makes GitHub serve the files as they are. Don't delete it. |
 | `AGENTS.md` | Rules for AI agents, and worth reading for people too |
